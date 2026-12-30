@@ -2,7 +2,7 @@
 
 ![Your North](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/your-north/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/your-north/)** · [发布版本](https://github.com/wenjun-uni/your-north/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/your-north/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/your-north/)** · [发布版本](https://github.com/wenjun-uni/your-north/releases)
 
 面向大学生和职场新人的职业探索与简历编辑原型。用户从五个访谈问题出发，梳理感兴趣的任务、已有经历和现实条件，再对照三种示例职业方向，尝试把一段经历写入中英文简历。
 

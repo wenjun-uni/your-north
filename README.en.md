@@ -2,7 +2,7 @@
 
 ![Your North](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/your-north/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/your-north/)** · [Releases](https://github.com/wenjun-uni/your-north/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/your-north/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/your-north/)** · [Releases](https://github.com/wenjun-uni/your-north/releases)
 
 A bilingual résumé studio for students exploring a first job. Walk through five interview questions, compare three sample career paths and revise a project description in Chinese.
 
